@@ -1,0 +1,24 @@
+<!doctype html>
+<html lang="en" data-theme="light">
+<head>
+  <meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="theme-color" content="#f5f7f8">
+  <title>Shape — JSON studio</title><link rel="stylesheet" href="styles.css"><script src="app.js" defer></script>
+</head>
+<body>
+  <header class="topbar"><a class="brand" href="#"><span class="brand-symbol" aria-hidden="true">{ }</span><span>shape<span class="brand-period">.</span></span></a><div class="header-actions"><span class="local-label"><span></span> RUNS LOCALLY</span><button id="theme" class="theme-button" aria-label="Switch to dark theme" title="Toggle color theme">◐</button></div></header>
+  <main class="shell">
+    <section class="intro"><div><p class="eyebrow">JSON WORKSPACE <span class="local-pill">PRIVATE BY DESIGN</span></p><h1>Make your data<br><span>make sense.</span></h1><p class="intro-copy">Format, inspect, and validate JSON — right here in your browser.</p></div><button id="sample" class="sample-button">Load sample <span aria-hidden="true">↗</span></button></section>
+    <section class="toolbar" aria-label="JSON actions"><div class="action-group"><button id="format" class="action primary">Format <kbd>⌘ ↵</kbd></button><button id="minify" class="action">Minify</button><button id="validate" class="action">Validate</button><button id="csv" class="action">JSON → CSV</button></div><div class="action-group utility"><button id="copy" class="action">Copy output</button><button id="download" class="action">Download</button><button id="clear" class="action quiet">Clear</button></div></section>
+    <div id="status" class="status" role="status" aria-live="polite">Paste JSON or load a sample to get started.</div>
+    <section class="editors" aria-label="JSON editor">
+      <article class="editor-panel"><header><div><span class="panel-index">01</span><strong>Input</strong><span class="file-label">input.json</span></div><span id="input-count" class="count">0 lines</span></header><div class="editor-body"><div id="gutter" class="gutter" aria-hidden="true">1</div><textarea id="input" aria-label="JSON input" spellcheck="false" placeholder='{"hello": "world"}'></textarea></div><div id="error-line" class="line-error" hidden></div></article>
+      <article class="editor-panel output-panel"><header><div><span class="panel-index">02</span><strong>Output</strong><span class="file-label">formatted.json</span></div><span id="output-count" class="count">Ready</span></header><textarea id="output" aria-label="Formatted JSON output" spellcheck="false" readonly placeholder="Your formatted output will appear here…"></textarea></article>
+    </section>
+    <section class="inspector">
+      <div class="inspector-head"><div><p class="eyebrow">INSPECTOR</p><h2>Explore your structure</h2></div><label class="tree-search"><span aria-hidden="true">⌕</span><input id="search" type="search" aria-label="Search within JSON" placeholder="Search keys and values"></label></div>
+      <div id="tree" class="tree" aria-live="polite"><p class="tree-empty">A collapsible view of your JSON will appear here.</p></div>
+    </section>
+    <footer>Shape processes everything locally. Your JSON never leaves this browser.</footer>
+  </main>
+</body>
+</html>

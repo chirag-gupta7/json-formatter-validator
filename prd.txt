@@ -1,0 +1,28 @@
+Objective: Web tool to format, validate, and manipulate JSON.
+Technical Stack: Vanilla JavaScript, HTML, CSS
+Features:
+
+Paste or type JSON into textarea
+Validate JSON syntax
+Format (prettify) JSON with indentation
+Minify JSON (remove whitespace)
+JSON to CSV conversion
+JSON tree viewer (collapsible)
+Search within JSON
+Copy formatted JSON to clipboard
+Error highlighting with line numbers
+Sample JSON templates
+Dark/light theme
+
+UI Requirements:
+
+Split view: input on left, output on right
+Toolbar with action buttons
+Error messages displayed prominently
+Monaco Editor for better editing experience
+
+Actions:
+
+Format, Minify, Validate, Clear
+Download as .json file
+Convert to CSV (for array of objects)
